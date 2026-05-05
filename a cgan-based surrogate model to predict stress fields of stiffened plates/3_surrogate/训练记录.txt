@@ -1,0 +1,7 @@
+unet
+Best model achieved test MSE: 0.000942 at epoch 835
+Training completed
+
+gan
+Epoch 423, Test MSE: 0.000273
+New best model saved at epoch 423 with test MSE: 0.000273

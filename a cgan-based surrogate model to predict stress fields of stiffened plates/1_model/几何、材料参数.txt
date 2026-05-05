@@ -1,0 +1,9 @@
+板的尺寸：2m*2m
+tp：20mm
+tw：20mm
+tf：20mm
+hw：100mm
+wf：50mm
+s：1000mm
+
+材料参数参见：https://www.fangzhenxiu.com/post/7717128/?code=091qaXkl2qHPPf4B1Zml25ScUZ1qaXkf；https://zhuanlan.zhihu.com/p/470453307
